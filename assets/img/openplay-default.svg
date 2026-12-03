@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice">
+  <rect width="600" height="360" fill="#1c2a24"/>
+  <g fill="#fff8c9" opacity=".9"><circle cx="70" cy="40" r="6"/><circle cx="210" cy="30" r="6"/><circle cx="390" cy="30" r="6"/><circle cx="530" cy="40" r="6"/></g>
+  <rect y="210" width="600" height="150" fill="#2f63b3"/>
+  <line x1="0" y1="250" x2="600" y2="250" stroke="#fff" stroke-width="3"/>
+  <line x1="300" y1="160" x2="300" y2="260" stroke="#ddd" stroke-width="4"/>
+  <path d="M120 200 L480 200" stroke="#eee" stroke-width="4"/>
+  <g>
+    <circle cx="170" cy="120" r="18" fill="#c58a5c"/><rect x="150" y="138" width="40" height="70" rx="14" fill="#e88db7"/><rect x="152" y="206" width="14" height="44" fill="#3b1d14"/><rect x="174" y="206" width="14" height="44" fill="#3b1d14"/>
+    <circle cx="420" cy="116" r="18" fill="#8d5a3b"/><rect x="400" y="134" width="40" height="74" rx="14" fill="#d9ec4f"/><rect x="402" y="206" width="14" height="44" fill="#3b1d14"/><rect x="424" y="206" width="14" height="44" fill="#3b1d14"/>
+    <rect x="196" y="140" width="34" height="40" rx="14" fill="#111" transform="rotate(30 213 160)"/>
+    <rect x="368" y="138" width="34" height="40" rx="14" fill="#111" transform="rotate(-30 385 158)"/>
+  </g>
+  <circle cx="300" cy="100" r="9" fill="#d9ec4f"/>
+</svg>

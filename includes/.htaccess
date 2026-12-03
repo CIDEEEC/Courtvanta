@@ -1,0 +1,2 @@
+# PHP include files are never opened directly in the browser
+Require all denied
